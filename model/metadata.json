@@ -1,0 +1,22 @@
+{
+  "architecture": "MobileNetV2 transfer learning",
+  "classes": [
+    {
+      "folder": "Bacterial leaf blight",
+      "display": "Bacterial Leaf Blight"
+    },
+    {
+      "folder": "Brown spot",
+      "display": "Brown Spot"
+    },
+    {
+      "folder": "Leaf smut",
+      "display": "Leaf Smut"
+    }
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "preprocessing": "rescale_0_255_to_minus1_1"
+}

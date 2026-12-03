@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep the original dataset and local split out of the application repository.
+rice_leaf_diseases/
+rice_leaf_diseases_split/
+
+# Do not commit Streamlit credentials.
+.streamlit/secrets.toml
