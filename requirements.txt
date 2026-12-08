@@ -1,4 +1,4 @@
 streamlit>=1.40,<2
-tensorflow>=2.16,<2.21
+tensorflow>=2.22,<2.23
 scikit-learn>=1.4,<2
 Pillow>=10,<13

@@ -74,7 +74,8 @@ disimpan oleh aplikasi.
 3. Buat repository GitHub dan unggah file aplikasi serta model. Jangan unggah
    dataset mentah.
 4. Di Streamlit Community Cloud, pilih repository, branch, dan `app.py` sebagai
-   entry point.
+   entry point. Untuk runtime Python 3.14, `requirements.txt` menggunakan
+   TensorFlow 2.22.x; pemuatan model dan inferensi telah diuji dengan versi ini.
 5. Setelah deployment, uji URL publik dari perangkat dan jaringan internet
    yang berbeda.
 
